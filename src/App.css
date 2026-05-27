@@ -1,0 +1,28 @@
+/* App Container Styles */
+.app {
+  padding: 1rem;
+}
+
+/* Grid Layout for User Cards */
+.grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1rem;
+  margin-top: 1rem;
+}
+
+/* User Card Styles */
+.user-card {
+  background: #3b3737;
+  padding: 1rem;
+  border-radius: 10px;
+  box-shadow: 0 4px 8px 0 rgba(0, 0, 0, 0.2);
+}
+
+/* User Card Image Styles */
+.user-card img {
+  width: 100%;
+  height: 250px;
+  object-fit: cover;
+  border-radius: 10px;
+}
